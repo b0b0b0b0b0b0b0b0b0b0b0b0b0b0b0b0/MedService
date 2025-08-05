@@ -1,0 +1,11 @@
+name: MedService
+main: com.black.minecraft.medService.MedService
+version: 1.0
+authors: [ b0b0b0 ]
+website: https://black-minecraft.com/
+depend: [Vault]
+commands:
+  med:
+    description: Medical service
+    usage: /med
+    aliases: [medic]

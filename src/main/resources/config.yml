@@ -1,0 +1,41 @@
+permissions:
+  doctor: "med.doctor"
+  duty: "med.duty"
+  reload: "med.reload"
+  take: "med.take"
+
+call:
+  patientMinHp: 2.0
+  requireBelowThreshold: true
+  expireSeconds: 60
+  cooldownPatientSeconds: 30
+  cooldownDoctorSeconds: 60
+  notifySound: ENTITY_EXPERIENCE_ORB_PICKUP
+
+teleport:
+  enabled: true
+  sameWorldOnly: true
+  safeRadius: 2.0
+
+healing:
+  trigger: RIGHT_CLICK
+  mode: BY_HEARTS
+  heartsPerHeal: 5
+  percentPerHeal: 50
+  maxOverheal: false
+  distanceToHeal: 4.0
+
+pricing:
+  base: 20.0
+  perHalfHeartMissing: 5.0
+  min: 10.0
+  max: 1000.0
+  roundTo: 1.0
+
+rules:
+  protectFromDoctorDamage: true      # врач -> пациент
+  protectDoctorFromPatient: true     # пациент -> врач
+  protectDoctorFromOthers: false     # любые другие игроки -> врач
+
+messages:
+  locale: ru
